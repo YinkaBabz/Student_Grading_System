@@ -1,0 +1,4 @@
+Java Development Kit (JDK) 8 or higher
+NetBeans IDE / IntelliJ IDEA
+(Optional) MySQL Server and JDBC Connector
+Operating System: Windows / macOS / Linux
